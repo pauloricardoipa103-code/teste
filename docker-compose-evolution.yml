@@ -1,0 +1,29 @@
+version: '3.3'
+
+services:
+  evolution-api:
+    container_name: evolution-api
+    image: atendai/evolution-api:v2.1.1
+    restart: always
+    ports:
+      - "8080:8080"
+    environment:
+      # Configurações básicas
+      SERVER_URL: http://localhost:8080
+      
+      # Autenticação - MUDE ESTA CHAVE!
+      AUTHENTICATION_API_KEY: equatorial_2026_chave_secreta
+      
+    volumes:
+      - evolution_data:/evolution/instances
+      - evolution_store:/evolution/store
+    networks:
+      - evolution_network
+
+volumes:
+  evolution_data:
+  evolution_store:
+
+networks:
+  evolution_network:
+    driver: bridge

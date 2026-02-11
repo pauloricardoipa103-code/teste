@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Equatorial Energia",
+  "description": "App corporativo para acompanhamento de equipes de campo. Governança, APR e registro de atividades.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

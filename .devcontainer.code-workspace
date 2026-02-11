@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": ".devcontainer"
+		},
+		{
+			"path": ".github"
+		},
+		{
+			"path": "components"
+		},
+		{
+			"path": "services"
+		}
+	]
+}
